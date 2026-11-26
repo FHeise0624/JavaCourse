@@ -2,8 +2,8 @@
 <module type="JAVA_MODULE" version="4">
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
-    <content url="file://$MODULE_DIR$/../Datatypes">
-      <sourceFolder url="file://$MODULE_DIR$/../Datatypes/src" isTestSource="false" />
+    <content url="file://$MODULE_DIR$/../coding_exercises/NumPatternValidator">
+      <sourceFolder url="file://$MODULE_DIR$/../coding_exercises/NumPatternValidator/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />

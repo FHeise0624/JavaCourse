@@ -2,21 +2,24 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Conditions/Conditions.iml" filepath="$PROJECT_DIR$/Conditions/Conditions.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Datatypes/Datatypes.iml" filepath="$PROJECT_DIR$/Datatypes/Datatypes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/Abstract_Classes_and_Interfaces.iml" filepath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/Abstract_Classes_and_Interfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/Classes/Classes.iml" filepath="$PROJECT_DIR$/part_2/Classes/Classes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/Conditions/Conditions.iml" filepath="$PROJECT_DIR$/part_1/Conditions/Conditions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/Datatypes/Datatypes.iml" filepath="$PROJECT_DIR$/part_1/Datatypes/Datatypes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/Inheritance_and_Polymorphism.iml" filepath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/Inheritance_and_Polymorphism.iml" />
       <module fileurl="file://$PROJECT_DIR$/JavaCourseP1.iml" filepath="$PROJECT_DIR$/JavaCourseP1.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Loops/Loops.iml" filepath="$PROJECT_DIR$/Loops/Loops.iml" />
-      <module fileurl="file://$PROJECT_DIR$/MenuDrivenCalculator/MenuDrivenCalculator.iml" filepath="$PROJECT_DIR$/MenuDrivenCalculator/MenuDrivenCalculator.iml" />
-      <module fileurl="file://$PROJECT_DIR$/MethodsParameters/MethodsParameters.iml" filepath="$PROJECT_DIR$/MethodsParameters/MethodsParameters.iml" />
-      <module fileurl="file://$PROJECT_DIR$/MultiplicationTables/MultiplicationTables.iml" filepath="$PROJECT_DIR$/MultiplicationTables/MultiplicationTables.iml" />
-      <module fileurl="file://$PROJECT_DIR$/NumPatternValidator/NumPatternValidator.iml" filepath="$PROJECT_DIR$/NumPatternValidator/NumPatternValidator.iml" />
-      <module fileurl="file://$PROJECT_DIR$/NumberAnalyzer/NumberAnalyzer.iml" filepath="$PROJECT_DIR$/NumberAnalyzer/NumberAnalyzer.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Operators/Operators.iml" filepath="$PROJECT_DIR$/Operators/Operators.iml" />
-      <module fileurl="file://$PROJECT_DIR$/Print/Print.iml" filepath="$PROJECT_DIR$/Print/Print.iml" />
-      <module fileurl="file://$PROJECT_DIR$/TemperatureConverter/TemperatureConverter.iml" filepath="$PROJECT_DIR$/TemperatureConverter/TemperatureConverter.iml" />
-      <module fileurl="file://$PROJECT_DIR$/UserInput/UserInput.iml" filepath="$PROJECT_DIR$/UserInput/UserInput.iml" />
-      <module fileurl="file://$PROJECT_DIR$/methods/methods.iml" filepath="$PROJECT_DIR$/methods/methods.iml" />
-      <module fileurl="file://$PROJECT_DIR$/var/var.iml" filepath="$PROJECT_DIR$/var/var.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/Loops/Loops.iml" filepath="$PROJECT_DIR$/part_1/Loops/Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/MenuDrivenCalculator/MenuDrivenCalculator.iml" filepath="$PROJECT_DIR$/coding_exercises/MenuDrivenCalculator/MenuDrivenCalculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/MethodsParameters/MethodsParameters.iml" filepath="$PROJECT_DIR$/part_1/MethodsParameters/MethodsParameters.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/MultiplicationTables/MultiplicationTables.iml" filepath="$PROJECT_DIR$/coding_exercises/MultiplicationTables/MultiplicationTables.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/NumPatternValidator/NumPatternValidator.iml" filepath="$PROJECT_DIR$/coding_exercises/NumPatternValidator/NumPatternValidator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/NumberAnalyzer/NumberAnalyzer.iml" filepath="$PROJECT_DIR$/coding_exercises/NumberAnalyzer/NumberAnalyzer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/Operators/Operators.iml" filepath="$PROJECT_DIR$/part_1/Operators/Operators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/Print/Print.iml" filepath="$PROJECT_DIR$/part_1/Print/Print.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/TemperatureConverter/TemperatureConverter.iml" filepath="$PROJECT_DIR$/coding_exercises/TemperatureConverter/TemperatureConverter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/UserInput/UserInput.iml" filepath="$PROJECT_DIR$/part_1/UserInput/UserInput.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/methods/methods.iml" filepath="$PROJECT_DIR$/part_1/methods/methods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_1/var/var.iml" filepath="$PROJECT_DIR$/part_1/var/var.iml" />
     </modules>
   </component>
 </project>

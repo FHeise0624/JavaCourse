@@ -5,13 +5,59 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="da47e830-d6f7-4cb6-9bb6-d1a4a0107a3a" name="Changes" comment="Add programming exercises">
+      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/Abstract_Classes_and_Interfaces.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/src/Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/src/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/src/Cat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/src/Vehicle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Classes/Classes.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Classes/src/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/Inheritance_and_Polymorphism.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/src/Animal.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/src/Cat.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Conditions/Conditions.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Conditions/Conditions.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Conditions/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Conditions/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Datatypes/Datatypes.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Datatypes/Datatypes.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Datatypes/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Datatypes/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Loops/Loops.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Loops/Loops.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Loops/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Loops/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MenuDrivenCalculator/MenuDrivenCalculator.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/MenuDrivenCalculator/MenuDrivenCalculator.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MenuDrivenCalculator/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/MenuDrivenCalculator/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MethodsParameters/MethodsParameters.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/MethodsParameters/MethodsParameters.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MethodsParameters/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/MethodsParameters/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MultiplicationTables/MultiplicationTables.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/MultiplicationTables/MultiplicationTables.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MultiplicationTables/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/MultiplicationTables/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/NumPatternValidator/NumPatternValidator.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumPatternValidator/NumPatternValidator.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/NumPatternValidator/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumPatternValidator/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/NumberAnalyzer/NumberAnalyzer.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumberAnalyzer/NumberAnalyzer.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/NumberAnalyzer/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumberAnalyzer/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Operators/Operators.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Operators/Operators.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Operators/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Operators/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Print/Print.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Print/Print.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Print/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Print/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TemperatureConverter/TemperatureConverter.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/TemperatureConverter/TemperatureConverter.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TemperatureConverter/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/TemperatureConverter/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserInput/UserInput.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/UserInput/UserInput.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserInput/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/UserInput/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/methods/methods.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/methods/methods.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/methods/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/methods/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/var/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/var/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/var/var.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/var/var.iml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <excluded-from-favorite>
@@ -46,61 +92,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000213412162513" />
-      <entry key="S2" value="1.070277850600782" />
-      <entry key="S5" value="1.429324040638961" />
-      <entry key="S10" value="1.881036903543177" />
-      <entry key="S30" value="2.5030743970537612" />
-      <entry key="S60" value="2.736554946274717" />
-      <entry key="M2" value="3.1604132911257183" />
-      <entry key="M5" value="7.271831256732972" />
-      <entry key="M10" value="15.942467123590662" />
-      <entry key="M15" value="24.758955474202114" />
-      <entry key="M30" value="60.72645282802999" />
-      <entry key="H1" value="157.20626855439093" />
-      <entry key="H2" value="312.81538303922315" />
-      <entry key="H4" value="474.71689582936074" />
-      <entry key="D1" value="886.0499280633084" />
-      <entry key="W1" value="1102.336455390157" />
+      <entry key="MS100" value="0.002705291929904149" />
+      <entry key="MS500" value="0.3065087150132891" />
+      <entry key="S2" value="0.7440647524342452" />
+      <entry key="S5" value="0.890702393586421" />
+      <entry key="S10" value="1.0339109837291187" />
+      <entry key="S30" value="2.134192716699793" />
+      <entry key="S60" value="3.706355714037555" />
+      <entry key="M2" value="7.369840173536799" />
+      <entry key="M5" value="18.922760833662394" />
+      <entry key="M10" value="37.09316572024418" />
+      <entry key="M15" value="53.21532748400456" />
+      <entry key="M30" value="95.28498708270487" />
+      <entry key="H1" value="184.5461214559" />
+      <entry key="H2" value="343.67159534876885" />
+      <entry key="H4" value="527.8586367899594" />
+      <entry key="D1" value="989.2786049432914" />
+      <entry key="W1" value="1224.2979720743551" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.459824374913974E-94" />
-      <entry key="S5" value="5.579650643156148E-38" />
-      <entry key="S10" value="4.082738487016087E-19" />
-      <entry key="S30" value="1.5427538797552349E-6" />
-      <entry key="S60" value="0.0021779532100274198" />
-      <entry key="M2" value="0.08815020633023772" />
-      <entry key="M5" value="1.00985796990155" />
-      <entry key="M10" value="2.7413728162279076" />
-      <entry key="M15" value="4.441803023305983" />
-      <entry key="M30" value="12.752406327959886" />
-      <entry key="H1" value="40.2858928405817" />
-      <entry key="H2" value="88.79141635745894" />
-      <entry key="H4" value="141.6038403803277" />
-      <entry key="D1" value="292.17384272002556" />
-      <entry key="W1" value="373.23607223100095" />
+      <entry key="MS100" value="1.000000013807238" />
+      <entry key="MS500" value="1.0267930011448179" />
+      <entry key="S2" value="1.4045808669295246" />
+      <entry key="S5" value="1.6963092046910013" />
+      <entry key="S10" value="1.8344520412044965" />
+      <entry key="S30" value="1.9714469690145675" />
+      <entry key="S60" value="2.4945292982838905" />
+      <entry key="M2" value="4.437655737432893" />
+      <entry key="M5" value="10.506379099747793" />
+      <entry key="M10" value="20.109870818447224" />
+      <entry key="M15" value="27.89829016712882" />
+      <entry key="M30" value="44.30919063376942" />
+      <entry key="H1" value="72.75458008852524" />
+      <entry key="H2" value="122.86998583569864" />
+      <entry key="H4" value="182.48065322927883" />
+      <entry key="D1" value="348.47138720406855" />
+      <entry key="W1" value="435.84271625919314" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0012022894661571448" />
-      <entry key="MS500" value="0.2606230269683871" />
-      <entry key="S2" value="0.7651573899391526" />
-      <entry key="S5" value="1.1775644588286676" />
-      <entry key="S10" value="1.4951589577860045" />
-      <entry key="S30" value="2.0090174482025103" />
-      <entry key="S60" value="2.361653355750197" />
-      <entry key="M2" value="3.0101320476602758" />
-      <entry key="M5" value="8.160495360352453" />
-      <entry key="M10" value="18.609309668567413" />
-      <entry key="M15" value="29.14310203070442" />
-      <entry key="M30" value="73.434393771576" />
-      <entry key="H1" value="197.4486735157759" />
-      <entry key="H2" value="401.56793890311343" />
-      <entry key="H4" value="616.2924033218599" />
-      <entry key="D1" value="1178.214993939539" />
-      <entry key="W1" value="1475.5709599574202" />
+      <entry key="MS100" value="0.020178493317061515" />
+      <entry key="MS500" value="0.6582907498406624" />
+      <entry key="S2" value="1.79243857718526" />
+      <entry key="S5" value="2.399161369310625" />
+      <entry key="S10" value="2.761743138067594" />
+      <entry key="S30" value="4.058078823427123" />
+      <entry key="S60" value="6.164408851327613" />
+      <entry key="M2" value="11.76874739016108" />
+      <entry key="M5" value="29.384732575019665" />
+      <entry key="M10" value="57.15511098525008" />
+      <entry key="M15" value="81.0649324887569" />
+      <entry key="M30" value="139.54747598142148" />
+      <entry key="H1" value="257.25550960347016" />
+      <entry key="H2" value="466.50064492559454" />
+      <entry key="H4" value="710.3084340345033" />
+      <entry key="D1" value="1337.7403014219444" />
+      <entry key="W1" value="1660.1389637745576" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -138,11 +184,18 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/felix/IdeaProjects/JavaCourseP1/NumPatternValidator/src/Main.java",
+    "onboarding.tips.debug.path": "C:/Users/felix/IdeaProjects/JavaCourseP1/Abstract_Classes_and_Interfaces/src/Main.java",
     "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.Main (2)">
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\part_2" />
+      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\coding_exercises" />
+      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\part_1" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Main (3)">
     <configuration name="Main (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
       <module name="MultiplicationTables" />
@@ -157,9 +210,9 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Main (4)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="Main (3)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="TemperatureConverter" />
+      <module name="untitled" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -180,11 +233,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Main (3)" />
         <item itemvalue="Application.Main (2)" />
         <item itemvalue="Application.Main (1)" />
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.Main (5)" />
-        <item itemvalue="Application.Main (4)" />
       </list>
     </recent_temporary>
   </component>
@@ -236,14 +289,19 @@
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/Operators/src/Main.java</url>
+          <url>file://$PROJECT_DIR$/part_1/Operators/src/Main.java</url>
           <line>107</line>
           <option name="timeStamp" value="7" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/MethodsParameters/src/Main.java</url>
+          <url>file://$PROJECT_DIR$/part_1/MethodsParameters/src/Main.java</url>
           <line>29</line>
           <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/part_1/untitled/src/Main.java</url>
+          <line>14</line>
+          <option name="timeStamp" value="10" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

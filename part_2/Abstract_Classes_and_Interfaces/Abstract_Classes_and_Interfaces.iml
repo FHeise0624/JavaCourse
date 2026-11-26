@@ -2,8 +2,8 @@
 <module type="JAVA_MODULE" version="4">
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
-    <content url="file://$MODULE_DIR$/../Print">
-      <sourceFolder url="file://$MODULE_DIR$/../Print/src" isTestSource="false" />
+    <content url="file://$MODULE_DIR$/../part_2/Abstract_Classes_and_Interfaces">
+      <sourceFolder url="file://$MODULE_DIR$/../part_2/Abstract_Classes_and_Interfaces/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
