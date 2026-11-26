@@ -4,13 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da47e830-d6f7-4cb6-9bb6-d1a4a0107a3a" name="Changes" comment="feat: add exercise1 module to project.">
-      <change afterPath="$PROJECT_DIR$/Loops/Loops.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Print/Print.iml" afterDir="false" />
+    <list default="true" id="da47e830-d6f7-4cb6-9bb6-d1a4a0107a3a" name="Changes" comment="feat: add datatypes, loops and conditions">
+      <change afterPath="$PROJECT_DIR$/Operators/Operators.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/UserInput/UserInput.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Exercise1/Exercise1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Datatypes/Datatypes.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Exercise1/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/Print/src/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -33,143 +31,162 @@
     </excluded-from-favorite>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "FHeise0624"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;FHeise0624&quot;
   }
-}]]></component>
+}</component>
   <component name="GithubDefaultAccount">
     <option name="defaultAccountId" value="a091bbd4-8b87-46f5-8e63-dec2debb27f9" />
   </component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/FHeise0624/JavaCourse",
-    "accountId": "a091bbd4-8b87-46f5-8e63-dec2debb27f9"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/FHeise0624/JavaCourse&quot;,
+    &quot;accountId&quot;: &quot;a091bbd4-8b87-46f5-8e63-dec2debb27f9&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000075977306602" />
-      <entry key="S2" value="1.0525014107587367" />
-      <entry key="S5" value="1.307658327943042" />
-      <entry key="S10" value="1.5559895240491248" />
-      <entry key="S30" value="2.361683756481766" />
-      <entry key="S60" value="4.538493461804432" />
-      <entry key="M2" value="8.714431126826458" />
-      <entry key="M5" value="17.183478001532997" />
-      <entry key="M10" value="27.297978711151966" />
-      <entry key="M15" value="38.32310324897455" />
-      <entry key="M30" value="68.59307982386434" />
-      <entry key="H1" value="105.2859607112827" />
-      <entry key="H2" value="145.40762716816903" />
-      <entry key="H4" value="187.06373775932144" />
-      <entry key="D1" value="252.14688449364516" />
-      <entry key="W1" value="268.14899800492645" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000022775720317" />
+      <entry key="S5" value="1.0250595665530713" />
+      <entry key="S10" value="1.2814176221728666" />
+      <entry key="S30" value="2.8795277876003236" />
+      <entry key="S60" value="5.0320450916838775" />
+      <entry key="M2" value="9.129002081742279" />
+      <entry key="M5" value="19.136343242106264" />
+      <entry key="M10" value="34.118287189769944" />
+      <entry key="M15" value="52.562638208536654" />
+      <entry key="M30" value="119.21891808156386" />
+      <entry key="H1" value="239.2388844404216" />
+      <entry key="H2" value="380.64921945194186" />
+      <entry key="H4" value="505.5811855329189" />
+      <entry key="D1" value="852.3321222892113" />
+      <entry key="W1" value="1046.1573970260342" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.0019908171140106E-237" />
-      <entry key="S2" value="1.6679865272702679E-59" />
-      <entry key="S5" value="5.910639408530705E-24" />
-      <entry key="S10" value="4.205112585600679E-12" />
-      <entry key="S30" value="3.3609859938897384E-4" />
-      <entry key="S60" value="0.03268876096292614" />
-      <entry key="M2" value="0.3523174396338225" />
-      <entry key="M5" value="1.7493561717319739" />
-      <entry key="M10" value="5.276251030497231" />
-      <entry key="M15" value="10.738679958967875" />
-      <entry key="M30" value="26.846907088139496" />
-      <entry key="H1" value="45.28063811295189" />
-      <entry key="H2" value="60.44560587696694" />
-      <entry key="H4" value="71.32020776945896" />
-      <entry key="D1" value="83.87971296910892" />
-      <entry key="W1" value="86.5384104293373" />
+      <entry key="MS500" value="1.2415671939945042E-109" />
+      <entry key="S2" value="5.935981751661271E-28" />
+      <entry key="S5" value="1.2864621793066178E-11" />
+      <entry key="S10" value="3.5867653956051954E-6" />
+      <entry key="S30" value="0.015689792713641983" />
+      <entry key="S60" value="0.1528757518982864" />
+      <entry key="M2" value="0.6638173356346742" />
+      <entry key="M5" value="2.527634182823527" />
+      <entry key="M10" value="6.410266665126754" />
+      <entry key="M15" value="11.366449358252105" />
+      <entry key="M30" value="30.825015246642337" />
+      <entry key="H1" value="69.63394349892377" />
+      <entry key="H2" value="116.94118562502082" />
+      <entry key="H4" value="159.84496280443457" />
+      <entry key="D1" value="291.3370216576676" />
+      <entry key="W1" value="364.89337687406396" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9138314502294005" />
-      <entry key="MS500" value="0.9821471091980448" />
-      <entry key="S2" value="1.047860725219301" />
-      <entry key="S5" value="1.3055167320359005" />
-      <entry key="S10" value="1.5547087052771666" />
-      <entry key="S30" value="2.351673107580611" />
-      <entry key="S60" value="4.547517656125214" />
-      <entry key="M2" value="9.038099675034777" />
-      <entry key="M5" value="18.907872496346837" />
-      <entry key="M10" value="32.54972813380025" />
-      <entry key="M15" value="49.03389651022273" />
-      <entry key="M30" value="95.40889757582936" />
-      <entry key="H1" value="150.540792061423" />
-      <entry key="H2" value="205.8354042627178" />
-      <entry key="H4" value="258.37282687722507" />
-      <entry key="D1" value="336.0242253399604" />
-      <entry key="W1" value="354.68705210532676" />
+      <entry key="MS100" value="1.1016305507831536E-5" />
+      <entry key="MS500" value="0.10195468666737623" />
+      <entry key="S2" value="0.5650888119958749" />
+      <entry key="S5" value="0.8193354114877462" />
+      <entry key="S10" value="1.1640737745239482" />
+      <entry key="S30" value="2.831771777898811" />
+      <entry key="S60" value="5.133488322804259" />
+      <entry key="M2" value="9.740757290606856" />
+      <entry key="M5" value="21.6085026218404" />
+      <entry key="M10" value="40.476224068320064" />
+      <entry key="M15" value="63.876993517146204" />
+      <entry key="M30" value="149.9882174131387" />
+      <entry key="H1" value="308.818145413379" />
+      <entry key="H2" value="497.547482749803" />
+      <entry key="H4" value="665.3978155588428" />
+      <entry key="D1" value="1143.6609498652633" />
+      <entry key="W1" value="1411.049319880234" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 4,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MI3IBw9VPFaGszROoZl6kfzRLX" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main (1).executor": "Run",
-    "Application.Main.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/felix/IdeaProjects/JavaCourseP1/Loops/src/Main.java",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main (2).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main (3).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main (4).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main (5).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/felix/IdeaProjects/JavaCourseP1/MenuDrivenCalculator/src/Main.java&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
   }
-}]]></component>
-  <component name="RunManager" selected="Application.Main (2)">
+}</component>
+  <component name="RunManager" selected="Application.Main (1)">
     <configuration name="Main (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="Datatypes" />
+      <module name="MultiplicationTables" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Main (2)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="Main (3)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="Conditions" />
+      <module name="UserInput" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main (4)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="TemperatureConverter" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main (5)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="NumberAnalyzer" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="UNNAMED_CLASS_CONFIGURATION" value="true" />
       <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="Print" />
+      <module name="MenuDrivenCalculator" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Main (2)" />
         <item itemvalue="Application.Main (1)" />
         <item itemvalue="Application.Main" />
+        <item itemvalue="Application.Main (5)" />
+        <item itemvalue="Application.Main (4)" />
+        <item itemvalue="Application.Main (3)" />
       </list>
     </recent_temporary>
   </component>
@@ -208,7 +225,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Merge branch 'main' of https://github.com/FHeise0624/JavaCourse&#10;&#10;# Conflicts:&#10;#&#9;.gitignore" />
     <MESSAGE value="feat: add exercise1 module to project." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: add exercise1 module to project." />
+    <MESSAGE value="feat: add datatypes, loops and conditions" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: add datatypes, loops and conditions" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -217,6 +235,16 @@
           <url>file://$PROJECT_DIR$/src/Main.java</url>
           <line>10</line>
           <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Operators/src/Main.java</url>
+          <line>107</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/MethodsParameters/src/Main.java</url>
+          <line>29</line>
+          <option name="timeStamp" value="8" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

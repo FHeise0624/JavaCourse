@@ -6,7 +6,16 @@
       <module fileurl="file://$PROJECT_DIR$/Datatypes/Datatypes.iml" filepath="$PROJECT_DIR$/Datatypes/Datatypes.iml" />
       <module fileurl="file://$PROJECT_DIR$/JavaCourseP1.iml" filepath="$PROJECT_DIR$/JavaCourseP1.iml" />
       <module fileurl="file://$PROJECT_DIR$/Loops/Loops.iml" filepath="$PROJECT_DIR$/Loops/Loops.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MenuDrivenCalculator/MenuDrivenCalculator.iml" filepath="$PROJECT_DIR$/MenuDrivenCalculator/MenuDrivenCalculator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MethodsParameters/MethodsParameters.iml" filepath="$PROJECT_DIR$/MethodsParameters/MethodsParameters.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MultiplicationTables/MultiplicationTables.iml" filepath="$PROJECT_DIR$/MultiplicationTables/MultiplicationTables.iml" />
+      <module fileurl="file://$PROJECT_DIR$/NumberAnalyzer/NumberAnalyzer.iml" filepath="$PROJECT_DIR$/NumberAnalyzer/NumberAnalyzer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Operators/Operators.iml" filepath="$PROJECT_DIR$/Operators/Operators.iml" />
       <module fileurl="file://$PROJECT_DIR$/Print/Print.iml" filepath="$PROJECT_DIR$/Print/Print.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TemperatureConverter/TemperatureConverter.iml" filepath="$PROJECT_DIR$/TemperatureConverter/TemperatureConverter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UserInput/UserInput.iml" filepath="$PROJECT_DIR$/UserInput/UserInput.iml" />
+      <module fileurl="file://$PROJECT_DIR$/methods/methods.iml" filepath="$PROJECT_DIR$/methods/methods.iml" />
+      <module fileurl="file://$PROJECT_DIR$/var/var.iml" filepath="$PROJECT_DIR$/var/var.iml" />
     </modules>
   </component>
 </project>
