@@ -1,0 +1,4 @@
+Area Calculator System
+
+Create an application that calculates the area of different shapes such as a circle and a rectangle.
+The program should allow the user to choose the shape, enter required dimensions, and display the calculated area.

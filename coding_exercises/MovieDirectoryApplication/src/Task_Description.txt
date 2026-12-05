@@ -1,0 +1,5 @@
+Movie Directory Application
+
+Build a program that allows users to maintain a list of movies with details such as id, title, and rating.
+The program should allow adding new movies, removing a movie using its id,
+and displaying movies that meet a minimum rating entered by the user.

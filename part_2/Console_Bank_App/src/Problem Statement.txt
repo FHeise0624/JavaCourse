@@ -1,0 +1,19 @@
+Problem Description
+
+Create a program that:
+1) Accepts the user's name as input.
+2) Initializes the account with a starting balance of 1000 €.
+3) Displays a menu with the following options:
+    - Check Balance
+    - Deposit Money
+    - Withdraw Money
+    - Exit
+
+The application must:
+Allow the user to check their current balance.
+Allow deposit s only if the entered amount is positive.
+Allow withdrawals only if:
+    - The amount is positive, and
+    - The amount does not exceed the available balance.
+Display appropriate success or error messages.
+Continue running until the user selects the Exit option.

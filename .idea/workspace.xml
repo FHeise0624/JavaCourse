@@ -4,47 +4,36 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="da47e830-d6f7-4cb6-9bb6-d1a4a0107a3a" name="Changes" comment="Add programming exercises">
-      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/Abstract_Classes_and_Interfaces.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/src/Animal.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/src/Car.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/src/Cat.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/src/Vehicle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Classes/Classes.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Classes/src/Car.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/Inheritance_and_Polymorphism.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/src/Animal.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/src/Cat.java" afterDir="false" />
+    <list default="true" id="da47e830-d6f7-4cb6-9bb6-d1a4a0107a3a" name="Changes" comment="Add notes for section two">
+      <change afterPath="$PROJECT_DIR$/coding_exercises/AreaCalculatorSystem/AreaCalculatorSystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/AreaCalculatorSystem/src/Task_Description.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/MovieDirectoryApplication/MovieDirectoryApplication.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/MovieDirectoryApplication/src/Task_Description.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/ProductCatalogApplication/ProductCatalogApplication.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/ProductCatalogApplication/src/EmptyCatalogException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/ProductCatalogApplication/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/ProductCatalogApplication/src/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/ProductCatalogApplication/src/Task_Description.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/RatingValidationSystem/RatingValidationSystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/RatingValidationSystem/src/Task_Description.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/ShoppingCartApplication/ShoppingCartApplication.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coding_exercises/ShoppingCartApplication/src/Task_Description.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Console_Bank_App/Console_Bank_App.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Console_Bank_App/src/Problem Statement.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/CustomExceptions/CustomExceptions.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/CustomExceptions/src/InsufficientBalanceException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/CustomExceptions/src/ProductNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Incapsulation/Incapsulation.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Incapsulation/src/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Iteration_and_Lambda_Expressions/Iteration_and_Lambda_Expressions.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/ListSetMap/ListSetMap.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/part_2/Refactoring_Banking_App/Refactoring_Banking_App.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Conditions/Conditions.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Conditions/Conditions.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Conditions/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Conditions/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Datatypes/Datatypes.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Datatypes/Datatypes.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Datatypes/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Datatypes/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Loops/Loops.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Loops/Loops.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Loops/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Loops/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MenuDrivenCalculator/MenuDrivenCalculator.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/MenuDrivenCalculator/MenuDrivenCalculator.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MenuDrivenCalculator/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/MenuDrivenCalculator/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MethodsParameters/MethodsParameters.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/MethodsParameters/MethodsParameters.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MethodsParameters/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/MethodsParameters/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MultiplicationTables/MultiplicationTables.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/MultiplicationTables/MultiplicationTables.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MultiplicationTables/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/MultiplicationTables/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NumPatternValidator/NumPatternValidator.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumPatternValidator/NumPatternValidator.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NumPatternValidator/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumPatternValidator/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NumberAnalyzer/NumberAnalyzer.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumberAnalyzer/NumberAnalyzer.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/NumberAnalyzer/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumberAnalyzer/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Operators/Operators.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Operators/Operators.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Operators/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Operators/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Print/Print.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Print/Print.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Print/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/Print/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TemperatureConverter/TemperatureConverter.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/TemperatureConverter/TemperatureConverter.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TemperatureConverter/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/TemperatureConverter/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserInput/UserInput.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/UserInput/UserInput.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserInput/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/UserInput/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/methods/methods.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/methods/methods.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/methods/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/methods/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/var/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/var/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/var/var.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_1/var/var.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/coding_exercises/NumPatternValidator/NumPatternValidator.iml" beforeDir="false" afterPath="$PROJECT_DIR$/coding_exercises/NumPatternValidator/NumPatternValidator.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/Abstract_Classes_and_Interfaces.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/Abstract_Classes_and_Interfaces.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/part_2/Classes/Classes.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_2/Classes/Classes.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/Inheritance_and_Polymorphism.iml" beforeDir="false" afterPath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/Inheritance_and_Polymorphism.iml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,6 +45,7 @@
       <list>
         <option value="Interface" />
         <option value="Class" />
+        <option value="Exception" />
       </list>
     </option>
   </component>
@@ -92,61 +82,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.002705291929904149" />
-      <entry key="MS500" value="0.3065087150132891" />
-      <entry key="S2" value="0.7440647524342452" />
-      <entry key="S5" value="0.890702393586421" />
-      <entry key="S10" value="1.0339109837291187" />
-      <entry key="S30" value="2.134192716699793" />
-      <entry key="S60" value="3.706355714037555" />
-      <entry key="M2" value="7.369840173536799" />
-      <entry key="M5" value="18.922760833662394" />
-      <entry key="M10" value="37.09316572024418" />
-      <entry key="M15" value="53.21532748400456" />
-      <entry key="M30" value="95.28498708270487" />
-      <entry key="H1" value="184.5461214559" />
-      <entry key="H2" value="343.67159534876885" />
-      <entry key="H4" value="527.8586367899594" />
-      <entry key="D1" value="989.2786049432914" />
-      <entry key="W1" value="1224.2979720743551" />
+      <entry key="MS100" value="1.7626088812530477E-4" />
+      <entry key="MS500" value="0.1775145032219828" />
+      <entry key="S2" value="0.6826997428294377" />
+      <entry key="S5" value="1.1960800921905657" />
+      <entry key="S10" value="1.9224923279264274" />
+      <entry key="S30" value="3.434775564377551" />
+      <entry key="S60" value="4.83912378313225" />
+      <entry key="M2" value="8.045788730596435" />
+      <entry key="M5" value="17.83758406047516" />
+      <entry key="M10" value="32.22352692792853" />
+      <entry key="M15" value="46.58272474217911" />
+      <entry key="M30" value="97.58672348115708" />
+      <entry key="H1" value="226.9220408073966" />
+      <entry key="H2" value="487.81366251578015" />
+      <entry key="H4" value="856.546160787869" />
+      <entry key="D1" value="1745.4380873005127" />
+      <entry key="W1" value="2134.260804180808" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.000000013807238" />
-      <entry key="MS500" value="1.0267930011448179" />
-      <entry key="S2" value="1.4045808669295246" />
-      <entry key="S5" value="1.6963092046910013" />
-      <entry key="S10" value="1.8344520412044965" />
-      <entry key="S30" value="1.9714469690145675" />
-      <entry key="S60" value="2.4945292982838905" />
-      <entry key="M2" value="4.437655737432893" />
-      <entry key="M5" value="10.506379099747793" />
-      <entry key="M10" value="20.109870818447224" />
-      <entry key="M15" value="27.89829016712882" />
-      <entry key="M30" value="44.30919063376942" />
-      <entry key="H1" value="72.75458008852524" />
-      <entry key="H2" value="122.86998583569864" />
-      <entry key="H4" value="182.48065322927883" />
-      <entry key="D1" value="348.47138720406855" />
-      <entry key="W1" value="435.84271625919314" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000109883627" />
+      <entry key="S2" value="1.017487773341772" />
+      <entry key="S5" value="1.3548429459298148" />
+      <entry key="S10" value="2.0894561111130336" />
+      <entry key="S30" value="3.594788791934065" />
+      <entry key="S60" value="4.795559725075566" />
+      <entry key="M2" value="7.346619440390305" />
+      <entry key="M5" value="15.467823214629396" />
+      <entry key="M10" value="27.521975247353225" />
+      <entry key="M15" value="37.93542709524543" />
+      <entry key="M30" value="63.37713194842086" />
+      <entry key="H1" value="105.14841039910854" />
+      <entry key="H2" value="181.47558640521967" />
+      <entry key="H4" value="292.6289542622441" />
+      <entry key="D1" value="585.5316457487277" />
+      <entry key="W1" value="722.2921433201068" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.020178493317061515" />
-      <entry key="MS500" value="0.6582907498406624" />
-      <entry key="S2" value="1.79243857718526" />
-      <entry key="S5" value="2.399161369310625" />
-      <entry key="S10" value="2.761743138067594" />
-      <entry key="S30" value="4.058078823427123" />
-      <entry key="S60" value="6.164408851327613" />
-      <entry key="M2" value="11.76874739016108" />
-      <entry key="M5" value="29.384732575019665" />
-      <entry key="M10" value="57.15511098525008" />
-      <entry key="M15" value="81.0649324887569" />
-      <entry key="M30" value="139.54747598142148" />
-      <entry key="H1" value="257.25550960347016" />
-      <entry key="H2" value="466.50064492559454" />
-      <entry key="H4" value="710.3084340345033" />
-      <entry key="D1" value="1337.7403014219444" />
-      <entry key="W1" value="1660.1389637745576" />
+      <entry key="MS100" value="2.3945891430259952E-4" />
+      <entry key="MS500" value="0.3167718554350693" />
+      <entry key="S2" value="1.2833011453767629" />
+      <entry key="S5" value="2.217734531747994" />
+      <entry key="S10" value="3.6915874112609206" />
+      <entry key="S30" value="6.797447132956682" />
+      <entry key="S60" value="9.411670098056572" />
+      <entry key="M2" value="15.168310753848509" />
+      <entry key="M5" value="33.12765757121751" />
+      <entry key="M10" value="59.60871283366803" />
+      <entry key="M15" value="84.39960572995398" />
+      <entry key="M30" value="160.8694927024285" />
+      <entry key="H1" value="331.99428974237924" />
+      <entry key="H2" value="669.2252418660406" />
+      <entry key="H4" value="1149.124351193314" />
+      <entry key="D1" value="2330.953180722859" />
+      <entry key="W1" value="2856.5500474448454" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -161,41 +151,46 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main (1).executor": "Run",
-    "Application.Main (2).executor": "Run",
-    "Application.Main (3).executor": "Run",
-    "Application.Main (4).executor": "Run",
-    "Application.Main (5).executor": "Run",
-    "Application.Main.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/felix/IdeaProjects/JavaCourseP1/Abstract_Classes_and_Interfaces/src/Main.java",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main (2).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main (3).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main (4).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main (5).executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/felix/IdeaProjects/JavaCourseP1/part_2/Refactoring_Banking_App/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\part_2" />
       <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\coding_exercises" />
-      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\part_1" />
+      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\part_2\Console Bank App\src" />
+      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\part_2" />
+      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\part_2\CustomExceptions\src" />
+      <recent name="C:\Users\felix\IdeaProjects\JavaCourseP1\part_2\CustomExceptions" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Main (3)">
+  <component name="RunManager" selected="Application.Main (5)">
     <configuration name="Main (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
       <module name="MultiplicationTables" />
@@ -212,32 +207,32 @@
     </configuration>
     <configuration name="Main (3)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="untitled" />
+      <module name="Console_Bank_App" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main (4)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="CustomExceptions" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="Main (5)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="NumberAnalyzer" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Main" />
-      <module name="MenuDrivenCalculator" />
+      <module name="ProductCatalogApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Main (5)" />
         <item itemvalue="Application.Main (3)" />
+        <item itemvalue="Application.Main (4)" />
         <item itemvalue="Application.Main (2)" />
         <item itemvalue="Application.Main (1)" />
-        <item itemvalue="Application.Main" />
-        <item itemvalue="Application.Main (5)" />
       </list>
     </recent_temporary>
   </component>
@@ -278,7 +273,8 @@
     <MESSAGE value="feat: add exercise1 module to project." />
     <MESSAGE value="feat: add datatypes, loops and conditions" />
     <MESSAGE value="Add programming exercises" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add programming exercises" />
+    <MESSAGE value="Add notes for section two" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add notes for section two" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

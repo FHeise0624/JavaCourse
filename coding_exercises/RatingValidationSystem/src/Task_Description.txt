@@ -1,0 +1,6 @@
+Rating Validation System
+
+Create an application where users can enter ratings for multiple items.
+Rating must be between 1 and 5.
+If an invalid rating is entered, the program should display a meaningful error message and allow the user to continue
+without terminating the application.

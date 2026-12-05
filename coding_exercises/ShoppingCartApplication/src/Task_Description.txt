@@ -1,0 +1,4 @@
+Shopping Cart Application
+
+Design a console-based shopping cart system where users can add items with prices, update item quantities,
+remove items, and display the total bill amount at checkout.

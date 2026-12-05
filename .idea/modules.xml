@@ -3,19 +3,30 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/Abstract_Classes_and_Interfaces.iml" filepath="$PROJECT_DIR$/part_2/Abstract_Classes_and_Interfaces/Abstract_Classes_and_Interfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/AreaCalculatorSystem/AreaCalculatorSystem.iml" filepath="$PROJECT_DIR$/coding_exercises/AreaCalculatorSystem/AreaCalculatorSystem.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_2/Classes/Classes.iml" filepath="$PROJECT_DIR$/part_2/Classes/Classes.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_1/Conditions/Conditions.iml" filepath="$PROJECT_DIR$/part_1/Conditions/Conditions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/Console_Bank_App/Console_Bank_App.iml" filepath="$PROJECT_DIR$/part_2/Console_Bank_App/Console_Bank_App.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/CustomExceptions/CustomExceptions.iml" filepath="$PROJECT_DIR$/part_2/CustomExceptions/CustomExceptions.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_1/Datatypes/Datatypes.iml" filepath="$PROJECT_DIR$/part_1/Datatypes/Datatypes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/Incapsulation/Incapsulation.iml" filepath="$PROJECT_DIR$/part_2/Incapsulation/Incapsulation.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/Inheritance_and_Polymorphism.iml" filepath="$PROJECT_DIR$/part_2/Inheritance_and_Polymorphism/Inheritance_and_Polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/Iteration_and_Lambda_Expressions/Iteration_and_Lambda_Expressions.iml" filepath="$PROJECT_DIR$/part_2/Iteration_and_Lambda_Expressions/Iteration_and_Lambda_Expressions.iml" />
       <module fileurl="file://$PROJECT_DIR$/JavaCourseP1.iml" filepath="$PROJECT_DIR$/JavaCourseP1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/ListSetMap/ListSetMap.iml" filepath="$PROJECT_DIR$/part_2/ListSetMap/ListSetMap.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_1/Loops/Loops.iml" filepath="$PROJECT_DIR$/part_1/Loops/Loops.iml" />
       <module fileurl="file://$PROJECT_DIR$/coding_exercises/MenuDrivenCalculator/MenuDrivenCalculator.iml" filepath="$PROJECT_DIR$/coding_exercises/MenuDrivenCalculator/MenuDrivenCalculator.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_1/MethodsParameters/MethodsParameters.iml" filepath="$PROJECT_DIR$/part_1/MethodsParameters/MethodsParameters.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/MovieDirectoryApplication/MovieDirectoryApplication.iml" filepath="$PROJECT_DIR$/coding_exercises/MovieDirectoryApplication/MovieDirectoryApplication.iml" />
       <module fileurl="file://$PROJECT_DIR$/coding_exercises/MultiplicationTables/MultiplicationTables.iml" filepath="$PROJECT_DIR$/coding_exercises/MultiplicationTables/MultiplicationTables.iml" />
       <module fileurl="file://$PROJECT_DIR$/coding_exercises/NumPatternValidator/NumPatternValidator.iml" filepath="$PROJECT_DIR$/coding_exercises/NumPatternValidator/NumPatternValidator.iml" />
       <module fileurl="file://$PROJECT_DIR$/coding_exercises/NumberAnalyzer/NumberAnalyzer.iml" filepath="$PROJECT_DIR$/coding_exercises/NumberAnalyzer/NumberAnalyzer.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_1/Operators/Operators.iml" filepath="$PROJECT_DIR$/part_1/Operators/Operators.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_1/Print/Print.iml" filepath="$PROJECT_DIR$/part_1/Print/Print.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/ProductCatalogApplication/ProductCatalogApplication.iml" filepath="$PROJECT_DIR$/coding_exercises/ProductCatalogApplication/ProductCatalogApplication.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/RatingValidationSystem/RatingValidationSystem.iml" filepath="$PROJECT_DIR$/coding_exercises/RatingValidationSystem/RatingValidationSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/part_2/Refactoring_Banking_App/Refactoring_Banking_App.iml" filepath="$PROJECT_DIR$/part_2/Refactoring_Banking_App/Refactoring_Banking_App.iml" />
+      <module fileurl="file://$PROJECT_DIR$/coding_exercises/ShoppingCartApplication/ShoppingCartApplication.iml" filepath="$PROJECT_DIR$/coding_exercises/ShoppingCartApplication/ShoppingCartApplication.iml" />
       <module fileurl="file://$PROJECT_DIR$/coding_exercises/TemperatureConverter/TemperatureConverter.iml" filepath="$PROJECT_DIR$/coding_exercises/TemperatureConverter/TemperatureConverter.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_1/UserInput/UserInput.iml" filepath="$PROJECT_DIR$/part_1/UserInput/UserInput.iml" />
       <module fileurl="file://$PROJECT_DIR$/part_1/methods/methods.iml" filepath="$PROJECT_DIR$/part_1/methods/methods.iml" />
