@@ -28,3 +28,10 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### IntelliJ personal settings ###
+.idea/workspace.xml
+
+### JVM crash logs ###
+hs_err_pid*.log
+replay_pid*.log
